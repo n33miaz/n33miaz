@@ -11,7 +11,6 @@
   <!-- Contact badges -->
   <a href="https://n33miaz.github.io/n33miaz-links/#linkedin"><img alt="LinkedIn" src="https://github-stats-api-rfi2.onrender.com/api/badge?icon=linkedin&label=LinkedIn&bg_color=0d1117&border_color=30363d&text_color=c9d1d9" height="35" /></a>
   <a href="https://n33miaz.github.io/n33miaz-links/#gmail"><img alt="Gmail" src="https://github-stats-api-rfi2.onrender.com/api/badge?icon=gmail&label=Gmail&bg_color=0d1117&border_color=30363d&text_color=c9d1d9" height="35" /></a>
-  <a href="https://n33miaz.github.io/n33miaz-links/#instagram"><img alt="Instagram" src="https://github-stats-api-rfi2.onrender.com/api/badge?icon=instagram&label=Instagram&bg_color=0d1117&border_color=30363d&text_color=c9d1d9" height="35" /></a>
 </div>
 <br/>
 
