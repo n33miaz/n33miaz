@@ -29,7 +29,7 @@
 <!-- BADGES FERRAMENTAS + DASHBOARD DE MÚSICA -->
 <div align="center">
   <!-- Badges -->
-  <img src="https://github-stats-api-rfi2.onrender.com/api/layout/badges?icons=linux,docker,dbeaver,postman&labels=Linux,Docker,DBeaver,Postman&bg_color=0d1117&border_color=30363d&text_color=c9d1d9&v=1" />
+  <img src="https://github-stats-api-rfi2.onrender.com/api/layout/badges?icons=linux,docker,dbeaver,postman&labels=Linux,Docker,DBeaver,Postman&bg_color=0d1117&border_color=30363d&text_color=c9d1d9&v=2" />
   <img src="https://github-stats-api-rfi2.onrender.com/api/layout/badges?icons=arduino,grafana,prometheus&labels=Arduino,Grafana,Prometheus&bg_color=0d1117&border_color=30363d&text_color=c9d1d9&v=1" />
   
   <!-- Dashboard Music -->
