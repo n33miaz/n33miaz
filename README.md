@@ -64,8 +64,3 @@
   <a href="https://n33miaz.github.io/n33miaz-links/#lumiapi"><img alt="LumiLivre RESTful API" width="264" src="https://github-stats-api-rfi2.onrender.com/api/pin?username=n33miaz&repo=lumilivre-api&custom_title=RESTful%20API&bg_color=0d1117&title_color=762075&text_color=c9d1d9&icon_color=762075&hide_border=true&min_width=270&show_description=false&v=2" /></a>
 </div>
 <br/>
-
-<!-- ABOUT THE GITHUB STATS API -->
-<div align="center">
-  <a href="https://n33miaz.github.io/n33miaz-links/#readmeapi"><img alt="About my GitHub Stats API" src="https://github-stats-api-rfi2.onrender.com/api/badge?icon=github&label=About%20my%20GitHub%20Stats%20API&bg_color=0d1117&border_color=30363d&text_color=c9d1d9" height="35" /></a>
-</div>
