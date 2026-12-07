@@ -30,7 +30,7 @@ jobs:
             --timeout 90
             --max-retries 3
             --retry-wait-time 10
-            --accept 200,429
+            --accept 200
             README.md
           fail: true
 
