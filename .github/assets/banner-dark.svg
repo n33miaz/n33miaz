@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="Neemias Cormino Manso: FullStack Developer">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c77dc6" stop-opacity=".20"/><stop offset=".6" stop-color="#c77dc6" stop-opacity="0"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="799" height="199" rx="16" fill="#0d1117"/>
+  <rect x=".5" y=".5" width="799" height="199" rx="16" fill="url(#g)" stroke="#30363d"/>
+  <rect x="40" y="52" width="96" height="96" rx="22" fill="#c77dc6" fill-opacity=".14" stroke="#c77dc6" stroke-opacity=".45" stroke-width="2"/>
+  <g transform="translate(59 71) scale(1.2)" fill="#c77dc6"><path d="M10 13l12 11-12 11M26 36h13" fill="none" stroke="#c77dc6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="166" y="101" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#f0f6fc">Neemias Cormino Manso</text>
+  <text x="168" y="141" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" fill="#9da7b3">FullStack Developer</text>
+</svg>
